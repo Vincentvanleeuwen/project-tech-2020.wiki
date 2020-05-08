@@ -44,9 +44,13 @@ On your profile page you have the option to answer some questions that are rando
 If you’re a full member, you don’t need to wait till the other person also liked your profile before being able to chat this person. You can just press chat to chat right away.
 
 #### **Pros**
-
++ Good for those who don’t like reading
++ Straight to the point
++ Shows how much you match to someone in a percentage
++ Free (with paid options)
 
 #### **Cons**
++ The personality test fell short for me. It creates a description of you and puts it in your profile. While the idea is great, the description didn’t really define me.
 
 
 ## https://www.hikiapp.com/
