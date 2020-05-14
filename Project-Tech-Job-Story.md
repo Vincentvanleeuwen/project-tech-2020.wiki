@@ -5,3 +5,8 @@
 **When** I see a new dog
 **I want to** know what kind of personality they have
 **So I can** make sure they could get along
+
+**When** I see a new dog
+**I want to** what their favourite toy is
+**So I can** bring this toy to the playdate.
+
