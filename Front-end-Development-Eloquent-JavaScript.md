@@ -26,6 +26,8 @@ let p = document.getElementByTagName('p');
 p.getAttribute("data-important");
 ```
 
+p.dataset creates an object of all data-specifications.
+
 ## Layout
 
 You can get the element's height and width by using the function .offsetHeight and .offsetWidth.
