@@ -110,8 +110,8 @@ It seems like every dating app will ask for some specific data upon first openin
 
 You can change this here.
 
-![alt text](https://github.com/Vincentvanleeuwen/project-tech-2020/blob/master/lib/img/happnPreferences.jpg?raw=true 
- "Happn Preferences”)
+![alt text](https://github.com/Vincentvanleeuwen/project-tech-2020/blob/master/lib/img/happnPreferences.jpg?raw=true "Happn Preferences")
+
 
 ### Unique Features
 +**Cross match**
