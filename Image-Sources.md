@@ -1,4 +1,4 @@
-Samoyed:
+Samoyed pictures:
 
 [https://unsplash.com/photos/TDVDhBQorjc](https://unsplash.com/photos/TDVDhBQorjc)
 
@@ -8,7 +8,7 @@ Samoyed:
 
 [https://unsplash.com/photos/_O-gRWfm3Lo](https://unsplash.com/photos/_O-gRWfm3Lo)
 
-Shepherd:
+Shepherd pictures:
 
 [https://unsplash.com/photos/NLYlix4HQAI](https://unsplash.com/photos/NLYlix4HQAI)
 
@@ -18,7 +18,7 @@ Shepherd:
 
 [https://unsplash.com/photos/PCtm5A_plbo](https://unsplash.com/photos/PCtm5A_plbo)
 
-Shiba
+Shiba pictures:
 
 [https://unsplash.com/photos/8eUWlf86RNI](https://unsplash.com/photos/8eUWlf86RNI)
 
@@ -28,7 +28,7 @@ Shiba
 
 [https://unsplash.com/photos/Qi1BfZO8h2s](https://unsplash.com/photos/Qi1BfZO8h2s)
 
-labrador
+Labrador pictures:
 
 [https://unsplash.com/photos/Pzu9f6Nby5w](https://unsplash.com/photos/Pzu9f6Nby5w)
 
@@ -37,3 +37,7 @@ labrador
 [https://unsplash.com/photos/NCPamXjCt38](https://unsplash.com/photos/NCPamXjCt38)
 
 [https://unsplash.com/photos/O6UzDPFH36g](https://unsplash.com/photos/O6UzDPFH36g)
+
+Bobby: 
+
+Images are my own.
