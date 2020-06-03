@@ -74,3 +74,6 @@ dogSchema.statics = {
 }
 ```
 Here you can see how blockMatch returns a higher order function. It will return only dogs that match the match variable.
+
+## Source
+McGinnis, T. ,“The Ultimate Guide to Hoisting, Scopes, and Closures in JavaScript” TylerMcGinnis, (2018, 16 October. ), https://tylermcginnis.com/ultimate-guide-to-execution-contexts-hoisting-scopes-and-closures-in-javascript/. at date 3 June. 2020,
