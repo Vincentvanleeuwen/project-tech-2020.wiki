@@ -27,6 +27,7 @@ async function dogVariables(req, res, next) {
   next();
 
 }
+dogVariables();
 console.log(allDogs) // undefined
 ```
 ## Hoisting
@@ -50,6 +51,7 @@ async function dogVariables(req, res, next) {
   next();
 
 }
+dogVariables();
 console.log(allDogs) // All the dogs!
 ```
 
