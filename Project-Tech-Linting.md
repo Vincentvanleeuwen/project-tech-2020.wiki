@@ -21,3 +21,6 @@ Here is an example of my own ESLint config file
 
 ![alt text](https://github.com/Vincentvanleeuwen/project-tech-2020/blob/master/lib/img/linter.png?raw=true "ESLint config")
 
+### Sources
+"Configuring ESLint" Retrieved from: https://eslint.org/docs/user-guide/configuring
+
