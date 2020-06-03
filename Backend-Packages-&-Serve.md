@@ -15,7 +15,12 @@ You can also set custom scripts in your package.json. You can for instance set t
 Now that the package.json is installed correctly you can start the server by running node app.js (or npm run dev if you've defined your scripts).
 
 You can define all the routes you're going to need by using app.get('/[ROUTE]). Express will then create this new route, and send the data you've placed with it.
-Once defined you can use res.send() to send the new page to the view.
+Once defined you can use res.send() to send the new page to the view, and run the server by using app.listen.
 
 There's also app.post('[ROUTE]'), when you create a form with the method post, it'll send the data with it to that route.
 Be sure to have bodyParser installed so you can call req.body on the form to get the data out of it.
+
+### Sources
+"4.x Api", SitePoint,  https://expressjs.com/en/api.html, at date 3 June. 2020,
+
+Wanyoike, M., and  Dierx, P.“A Beginner's Guide to Npm, the Node Package Manager.” SitePoint, 3 Mar. 2020, www.sitepoint.com/beginners-guide-node-package-manager/. at date 3 June. 2020,
