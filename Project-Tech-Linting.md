@@ -19,3 +19,5 @@ So I had to come up with my configuration file manually. I like a lot of space i
 ## My Config
 Here is an example of my own ESLint config file
 
+![alt text](https://github.com/Vincentvanleeuwen/project-tech-2020/blob/master/lib/img/linter.png?raw=true "ESLint config")
+
