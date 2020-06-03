@@ -21,6 +21,6 @@ There's also app.post('[ROUTE]'), when you create a form with the method post, i
 Be sure to have bodyParser installed so you can call req.body on the form to get the data out of it.
 
 ### Sources
-"4.x Api", SitePoint,  https://expressjs.com/en/api.html, at date 3 June. 2020,
+"4.x Api", Expressjs,  https://expressjs.com/en/api.html, at date 3 June. 2020,
 
 Wanyoike, M., and  Dierx, P.“A Beginner's Guide to Npm, the Node Package Manager.” SitePoint, 3 Mar. 2020, www.sitepoint.com/beginners-guide-node-package-manager/. at date 3 June. 2020,
