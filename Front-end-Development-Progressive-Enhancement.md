@@ -16,6 +16,10 @@ This is why graceful degradation is referred to as a browser oriented method.
 
 Progressive enhancement isn't about browsers, it's about the content. You can start by putting down all of the content you'd like to show. Once you got a good foundation you can add your CSS styles to the content, lastly you can add the JavaScript functionalities to make it more visually pleasing.
 
+## Progressive enhancement in the PlayDate app
+To make the chat function of PlayDate progressively enhanced I have decided to show people a message to use JavaScript when it's not enabled, but still let the user send messages.
+
+
 ### Sources
 Craig, William. “Progressive Enhancement 101: Overview and Best Practices.” 
   WebFX Blog, 19 Nov. 2018, www.webfx.com/blog/web-design/progressive-enhancement/.
