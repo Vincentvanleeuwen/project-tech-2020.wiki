@@ -19,6 +19,7 @@ Progressive enhancement isn't about browsers, it's about the content. You can st
 ## Progressive enhancement in the PlayDate app
 To make the chat function of PlayDate progressively enhanced I have decided to show people a message to use JavaScript when it's not enabled, but still let the user send messages.
 It refreshes the page every 10 seconds so it can check for new messages, and make the user able to send another message.
+
 ![alt text](https://github.com/Vincentvanleeuwen/project-tech-2020/blob/master/lib/img/progressive-enhancement.gif?raw=true "Creating an account")
 
 ### Sources
