@@ -39,7 +39,7 @@ By placing allDogs outside the function, without a definition, you can then set 
 let allDogs;
 async function dogVariables(req, res, next) {
 
-  allDogs = await getDogs(); // You won't be able to use this outside the function
+  allDogs = await getDogs(); // You can now acces allDogs outside this function!!
   const allMessages = await getMessages();
 
   req.session.user = {email: req.body.email};
