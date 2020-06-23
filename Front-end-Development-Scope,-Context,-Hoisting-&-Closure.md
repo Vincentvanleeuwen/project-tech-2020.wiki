@@ -128,4 +128,5 @@ MDN contributors. (May 31, 2020). "Closures", at https://developer.mozilla.org/e
 Gillus, T. (December 13, 2015). "JavaScript Variables and Functions are Hoisted Prior to Execution" at http://tramaine.me/blog/javascript-variables-and-functions-are-hoisted-prior-to-execution#:~:text=All%20JavaScript%20code%20executes%20in,and%20functions%20into%20memory%20space. at date 23 June, 2020.
 
 Ogura, M. (Aug 17, 2017). "JS Demystified 03— Scope" at https://codeburst.io/js-demystified-03-scope-f841ecad5c23 at date 23 June, 2020.
+
 Ogura, M. (Aug 24, 2017). "JS Demystified 04 — Execution Context" at https://codeburst.io/js-demystified-04-execution-context-97dea52c8ac6#:~:text=In%20JavaScript%2C%20execution%20context%20is,starts%20to%20execute%20any%20code. at date 23 June, 2020.
