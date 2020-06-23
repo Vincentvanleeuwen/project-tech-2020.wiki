@@ -22,6 +22,8 @@ function dogs() {
 ```
 ## Scope
 Each scope has access to it's outer scopes, as far as to the global scope. This is referred to as the "Scope chain". The scope chain doesn't know anything about their siblings. Therefore if you define a variable in a function, and you put a function below that and try to access it, it'll return undefined.
+Inside the function it's called the local scope. All the variables you define here won't be accessible from outside the function.
+You can also put another function in a function. Within this function is the nested local scope.
 
 ```javascript
 const oneDog = "Bobby"; // The global scope!
