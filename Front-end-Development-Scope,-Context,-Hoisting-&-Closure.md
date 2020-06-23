@@ -1,6 +1,9 @@
 ## Global Execution Context
-The Global Execution Context is fairly simple.
-The window contains the global object. If you'd like to use the global context, you can either call window or this.
+The Global Execution Context is created before any code is executed. If you execute a function, a new execution context is created. In every execution context "this" is applied.
+Execution Context actually just holds information about the surroundings in the function it's being executed in.
+
+If you compare the global this with an inner function this, it'll return that they are in fact the same.
+The window contains the global object. If you'd like to use the global context, you can either call window or this in the global scope.
 It starts by creating all the variables and functions. Once it created these, it'll assign them to the name you've given it. e.g.:
 ```javascript
 let matches = require('./routes/matches');
@@ -8,27 +11,40 @@ let matches = require('./routes/matches');
 It'll first create the require function. Once this has been created it'll assign it to the variable "matches".
 Therefore in the creation phase, matches will be undefined. Once the Global execution context executed, it won't be undefined anymore.
 
+You can also assign this to a variable. So you can set the variable to a value that will be lost otherwise for later use.
+For example
+```javascript
+var oldThis;
+
+function dogs() {
+  oldThis = this; // Saves the current this into a variable
+} 
+```
 ## Scope
-The scope means, where you can access the functions/variables.
-If you for example put a "const test" in a function, you won't be able to read that variable outside that function.
+Each scope has access to it's outer scopes, as far as to the global scope. This is referred to as the "Scope chain". The scope chain doesn't know anything about their siblings. Therefore if you define a variable in a function, and you put a function below that and try to access it, it'll return undefined.
 
 ```javascript
-async function dogVariables(req, res, next) {
+const oneDog = "Bobby"; // The global scope!
+function dogVariables() { // The local scope!
 
   const allDogs = await getDogs(); // You won't be able to use this outside the function
-  const allMessages = await getMessages();
 
-  req.session.user = {email: req.body.email};
-  req.session.matches = Dog.dogMatches(allDogs, req.session.user);
-  req.session.allDogs = allDogs;
-  req.session.selected = Dog.selectedConversation(req.session.allDogs,req.session.user, 0);
-  req.session.messages =  Message.getMessages(allMessages, req.session.user.email, req.session.selected.email);
+  console.log(oneDog) // Still works! Returns "Bobby"
 
-  next();
-
+  function labradors() { // Nested local scope!
+     console.log(oneDog) // Still works! Returns "Bobby"
+  }
 }
+
+function catVariables() {
+ console.log(oneDog) // returns "Bobby"!
+ console.log(allDogs) // returns undefined because it's in the local scope of dogVariables.
+}
+
 dogVariables();
-console.log(allDogs) // undefined
+catVariables();
+
+console.log(allDogs); // undefined!
 ```
 ## Hoisting
 
@@ -81,7 +97,7 @@ function dogVariables() { // The function within the global scope.
   dogs = await Dog.getDogs(); // This is the local scope. This can only be read within the function
 
   // Set the session for this user if undefined
-  function setSession() { // This is the closure. It's the function within dogVariables(req, res, next);
+  function setSession() { // This is the closure. It's the function within dogVariables();
       console.log(dogs) // returns an array with dogs  ['dog 1', 'dog 2', 'dog 3']
   }
 
@@ -99,4 +115,7 @@ McGinnis, T. (2018, 16 October. ). “The Ultimate Guide to Hoisting, Scopes, an
 
 MDN contributors. (May 31, 2020). "Closures", at https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures at date 23 June, 2020.
 
-Gillus, T. (December 13, 2015). "JavaScript Variables and Functions are Hoisted Prior to Execution" at http://tramaine.me/blog/javascript-variables-and-functions-are-hoisted-prior-to-execution#:~:text=All%20JavaScript%20code%20executes%20in,and%20functions%20into%20memory%20space.
+Gillus, T. (December 13, 2015). "JavaScript Variables and Functions are Hoisted Prior to Execution" at http://tramaine.me/blog/javascript-variables-and-functions-are-hoisted-prior-to-execution#:~:text=All%20JavaScript%20code%20executes%20in,and%20functions%20into%20memory%20space. at date 23 June, 2020.
+
+Ogura, M. (Aug 17, 2017). "JS Demystified 03— Scope" at https://codeburst.io/js-demystified-03-scope-f841ecad5c23 at date 23 June, 2020.
+Ogura, M. (Aug 24, 2017). "JS Demystified 04 — Execution Context" at https://codeburst.io/js-demystified-04-execution-context-97dea52c8ac6#:~:text=In%20JavaScript%2C%20execution%20context%20is,starts%20to%20execute%20any%20code. at date 23 June, 2020.
