@@ -93,7 +93,7 @@ console.log(allDogs) // All the dogs!
 
 ## Closures
 
-A closure is actually just a function bundled with another function. With closures you can access the outside scopes from the inner function.
+A closure is actually just a function bundled with another function. With closures you can access the outside scopes from the inner function. Closures are created each time a function is executed. Lexical scoping is what they use for closures. With lexical scoping you can only access your parents variables, but not the other way around.
 Read the comments for further explanation.
 
 ```javascript
