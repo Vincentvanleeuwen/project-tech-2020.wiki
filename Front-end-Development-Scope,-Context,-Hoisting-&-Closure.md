@@ -32,14 +32,17 @@ console.log(allDogs) // undefined
 ```
 ## Hoisting
 
-In Javascript all functions and variables are hoisted. Hoisting means that you can use a function or variable before it's defined. For instance:
+In JavaScript all functions and variables are hoisted. Hoisting means that you can use a function or variable before it's defined, this is done by placing all the code starting with **var**, **const**, **let** or **function** into memory space. During this the scope chain will be created, and lastly will the value of this be set to the default global namespace, AKA the window object. This is also called the creation phase. After the creation phase the execution phase starts. In the execution phase Javascript will read each line of code. During this Javascript allows each variable or function to access the memory space to add the values that have been set before the initial declaration of the variable or function.
+The act of saving the functions and variables in a so called memory space and making them available in the execution phase is called hoisting.
+
+For example:
 ```javascript
 animal = "dog";
-const animal = "cow"
+const animal;
+console.log(animal) // returns "dog"
 ```
 
-
-If you however would like to be able to use that variable outside the function you can make use of Hoisting.
+If you would like to be able to use a variable outside the function you can make use of Hoisting.
 By placing allDogs outside the function, without a definition, you can then set the variable within the function, and still use it outside the function.
 
 ```javascript
@@ -92,6 +95,8 @@ console.log(dogs) // returns an array with dogs  ['dog 1', 'dog 2', 'dog 3']
 
 
 ## Sources
-McGinnis, T. (2018, 16 October. ). “The Ultimate Guide to Hoisting, Scopes, and Closures in JavaScript” TylerMcGinnis,  https://tylermcginnis.com/ultimate-guide-to-execution-contexts-hoisting-scopes-and-closures-in-javascript/. at date 3 June, 2020.
+McGinnis, T. (2018, 16 October. ). “The Ultimate Guide to Hoisting, Scopes, and Closures in JavaScript” TylerMcGinnis, at https://tylermcginnis.com/ultimate-guide-to-execution-contexts-hoisting-scopes-and-closures-in-javascript/. at date 3 June, 2020.
 
-MDN contributors. (May 31, 2020). "Closures", https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures at date 23 June, 2020.
+MDN contributors. (May 31, 2020). "Closures", at https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures at date 23 June, 2020.
+
+Gillus, T. (December 13, 2015). "JavaScript Variables and Functions are Hoisted Prior to Execution" at http://tramaine.me/blog/javascript-variables-and-functions-are-hoisted-prior-to-execution#:~:text=All%20JavaScript%20code%20executes%20in,and%20functions%20into%20memory%20space.
