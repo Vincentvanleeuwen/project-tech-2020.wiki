@@ -1,5 +1,5 @@
-## Global Execution Context
-The Global Execution Context is created before any code is executed. If you execute a function, a new execution context is created. In every execution context "this" is applied.
+## Execution Context
+The Global Execution Context is created before any code is executed, it will assign "this" to the window object. If you execute a function, a new execution context is created this is what they call the functional execution context. In every execution context "this" is applied.
 Execution Context actually just holds information about the surroundings in the function it's being executed in.
 
 If you compare the global this with an inner function this, it'll return that they are in fact the same.
@@ -16,9 +16,17 @@ For example
 ```javascript
 var oldThis;
 
-function dogs() {
+function dogs(breed) {
   oldThis = this; // Saves the current this into a variable
+  
+  this.breed = breed // Add a variable to the this object
+  
+  getBreed = () => {
+    return `The dog is a ${this.breed}` // Refers to this.breed in the local scope
+  }
 } 
+dogs('labrador');
+
 ```
 ## Scope
 Each scope has access to it's outer scopes, as far as to the global scope. This is referred to as the "Scope chain". The scope chain doesn't know anything about their siblings. Therefore if you define a variable in a function, and you put a function below that and try to access it, it'll return undefined.
