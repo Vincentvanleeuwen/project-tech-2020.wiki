@@ -32,6 +32,13 @@ console.log(allDogs) // undefined
 ```
 ## Hoisting
 
+In Javascript all functions and variables are hoisted. Hoisting means that you can use a function or variable before it's defined. For instance:
+```javascript
+animal = "dog";
+const animal = "cow"
+```
+
+
 If you however would like to be able to use that variable outside the function you can make use of Hoisting.
 By placing allDogs outside the function, without a definition, you can then set the variable within the function, and still use it outside the function.
 
@@ -57,25 +64,34 @@ console.log(allDogs) // All the dogs!
 
 ## Closures
 
-A closure is when your function returns another function. This is useful for making your custom functions. for instance:
+A closure is actually just a function bundled with another function. With closures you can access the outside scopes from the inner function.
+Read the comments for further explanation.
 
 ```javascript
-dogSchema.statics = {
+const dogs = []; // This is the global scope. You can access this constant everywhere.
 
-  blockMatch: (match, currentDog) => {
+console.log(dogs) //Returns an empty array
 
-    return currentDog.filter(dog => {
+function dogVariables() { // The function within the global scope.
 
-      if (dog !== match) {
-        return dog;
-      }
+  // Get dogs collection & messages collection from mongoDB
+  dogs = await Dog.getDogs(); // This is the local scope. This can only be read within the function
 
-    });
-
+  // Set the session for this user if undefined
+  function setSession() { // This is the closure. It's the function within dogVariables(req, res, next);
+      console.log(dogs) // returns an array with dogs  ['dog 1', 'dog 2', 'dog 3']
   }
-}
-```
-Here you can see how blockMatch returns a higher order function. It will return only dogs that match the match variable.
 
-## Source
-McGinnis, T. ,“The Ultimate Guide to Hoisting, Scopes, and Closures in JavaScript” TylerMcGinnis, (2018, 16 October. ), https://tylermcginnis.com/ultimate-guide-to-execution-contexts-hoisting-scopes-and-closures-in-javascript/. at date 3 June. 2020,
+}
+console.log(dogs) // Empty array
+
+dogVariables();
+
+console.log(dogs) // returns an array with dogs  ['dog 1', 'dog 2', 'dog 3']
+```
+
+
+## Sources
+McGinnis, T. (2018, 16 October. ). “The Ultimate Guide to Hoisting, Scopes, and Closures in JavaScript” TylerMcGinnis,  https://tylermcginnis.com/ultimate-guide-to-execution-contexts-hoisting-scopes-and-closures-in-javascript/. at date 3 June, 2020.
+
+MDN contributors. (May 31, 2020). "Closures", https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures at date 23 June, 2020.
